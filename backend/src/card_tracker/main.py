@@ -16,7 +16,7 @@ from card_tracker.api import (
 from card_tracker.config import settings
 from card_tracker.db.engine import init_db
 
-app = FastAPI(title="Card Tracker", version="0.1.0")
+app = FastAPI(title="Card Tracker", version="0.1.1")
 
 init_db()
 
